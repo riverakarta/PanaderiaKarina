@@ -1,0 +1,76 @@
+/* ==========================================================================
+   DESIGN SYSTEM - VARIABLES & THEME TOKENS
+   Panadería Artesanal "Masa & Origen"
+   ========================================================================== */
+
+/* Variables por defecto: MODO CLARO */
+:root {
+  /* Paleta de Colores - Modo Claro (Warm Bakery Palette) */
+  --bg-primary: #FAF6F0;
+  --bg-secondary: #FFFFFF;
+  --bg-tertiary: #F3EBDD;
+  --bg-glass: rgba(255, 255, 255, 0.85);
+
+  --text-primary: #2C221E;
+  --text-secondary: #5C4D44;
+  --text-muted: #8C7A6B;
+  --text-inverse: #FFFFFF;
+
+  --accent-gold: #C88A34;
+  --accent-gold-hover: #A66E20;
+  --accent-bronze: #8A4B27;
+  --accent-cream: #FDF9F3;
+
+  --border-color: #E8DCCB;
+  --border-focus: #C88A34;
+
+  /* Modales y Carrito Drawer */
+  --overlay-bg: rgba(44, 34, 30, 0.6);
+
+  /* Sombras */
+  --shadow-sm: 0 2px 8px rgba(44, 34, 30, 0.06);
+  --shadow-md: 0 8px 24px rgba(44, 34, 30, 0.1);
+  --shadow-lg: 0 16px 36px rgba(44, 34, 30, 0.15);
+
+  /* Tipografía */
+  --font-heading: 'Playfair Display', Georgia, serif;
+  --font-body: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Animaciones y Transiciones */
+  --transition-fast: 0.2s ease;
+  --transition-normal: 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Bordes Redondeados */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-full: 9999px;
+}
+
+/* Modo Oscuro - Activado mediante la clase .dark-theme en <html> */
+html.dark-theme {
+  --bg-primary: #181412;
+  --bg-secondary: #221C18;
+  --bg-tertiary: #2D2520;
+  --bg-glass: rgba(34, 28, 24, 0.88);
+
+  --text-primary: #F5EBE1;
+  --text-secondary: #D4C3B3;
+  --text-muted: #9E8C7E;
+  --text-inverse: #181412;
+
+  --accent-gold: #E5A449;
+  --accent-gold-hover: #F2B965;
+  --accent-bronze: #D2723A;
+  --accent-cream: #28201B;
+
+  --border-color: #3B3029;
+  --border-focus: #E5A449;
+
+  --overlay-bg: rgba(0, 0, 0, 0.75);
+
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 16px 36px rgba(0, 0, 0, 0.5);
+}

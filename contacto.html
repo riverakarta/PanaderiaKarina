@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contacto y pedidos especiales en Masa & Origen. Reserva tu lote de pan recién horneado.">
+  <title>Contacto & Pedidos | Masa & Origen</title>
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo" aria-label="Inicio Panadería Masa y Origen">
+        <span class="logo-icon">🌾</span>
+        <span>Masa & Origen</span>
+      </a>
+
+      <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Abrir menú de navegación" aria-expanded="false">
+        ☰
+      </button>
+
+      <nav>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html" class="nav-link">Inicio</a></li>
+          <li><a href="menu.html" class="nav-link">Menú Completo</a></li>
+          <li><a href="index.html#proceso" class="nav-link">Nuestro Proceso</a></li>
+          <li><a href="index.html#testimonios" class="nav-link">Testimonios</a></li>
+          <li><a href="contacto.html" class="nav-link active">Contacto & Pedidos</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle-btn" id="theme-toggle-btn" aria-label="Cambiar a modo oscuro">
+          <span id="theme-icon">🌙</span>
+        </button>
+
+        <button class="cart-icon-btn cart-toggle-trigger" aria-label="Ver carrito de compras">
+          🛒
+          <span class="cart-badge-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <main style="padding-top: 100px;">
+    <section class="section-padding container">
+      <div class="hero-grid" style="grid-template-columns: 1fr 1fr;">
+        
+        <!-- Formulario Validado -->
+        <div class="reveal">
+          <span class="badge">Escríbenos o Haz un Pedido</span>
+          <h1 class="section-title">Ponte en Contacto</h1>
+          <p class="section-subtitle" style="margin-bottom: 2rem;">¿Tienes un evento especial o deseas encargar un lote de pan de masa madre? Envíanos tu mensaje.</p>
+
+          <div class="alert-success" id="form-success-alert" role="alert">
+            ✅ <strong>¡Mensaje Enviado con Éxito!</strong> Nos pondremos en contacto contigo en breve para confirmar tu solicitud.
+          </div>
+
+          <form id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="contact-name" class="form-label">Nombre Completo *</label>
+              <input type="text" id="contact-name" class="form-control" placeholder="Ej. Ana María Gómez" required>
+              <span class="form-error-msg">Ingresa un nombre válido.</span>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-email" class="form-label">Correo Electrónico *</label>
+              <input type="email" id="contact-email" class="form-control" placeholder="ejemplo@correo.com" required>
+              <span class="form-error-msg">Ingresa un correo electrónico válido.</span>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-subject" class="form-label">Asunto</label>
+              <select id="contact-subject" class="form-control">
+                <option value="pedido">Pedido Especial / Evento</option>
+                <option value="informacion">Consulta General</option>
+                <option value="comentario">Comentario o Sugerencia</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message" class="form-label">Mensaje o Detalle del Pedido *</label>
+              <textarea id="contact-message" class="form-control" rows="5" placeholder="Escribe aquí los detalles de tu pedido..." required></textarea>
+              <span class="form-error-msg">El mensaje debe tener al menos 10 caracteres.</span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block">Enviar Mensaje</button>
+          </form>
+        </div>
+
+        <!-- Información de Ubicación & Horarios -->
+        <div class="reveal" style="background-color: var(--bg-secondary); padding: 2.5rem; border-radius: var(--radius-lg); border: 1px solid var(--border-color); height: fit-content;">
+          <h2 style="font-size: 1.8rem; margin-bottom: 1.5rem; color: var(--accent-gold);">Visítanos en la Panadería</h2>
+          
+          <div style="margin-bottom: 1.5rem;">
+            <h3>📍 Dirección</h3>
+            <p style="color: var(--text-secondary); margin-top: 0.25rem;">Calle de los Maestros Panaderos #124, Colonia Centro</p>
+          </div>
+
+          <div style="margin-bottom: 1.5rem;">
+            <h3>📞 Teléfono & WhatsApp</h3>
+            <p style="color: var(--text-secondary); margin-top: 0.25rem;">+52 (55) 8765-4321</p>
+          </div>
+
+          <div style="margin-bottom: 1.5rem;">
+            <h3>⏰ Horarios de Horneado</h3>
+            <p style="color: var(--text-secondary); margin-top: 0.25rem;">Lunes a Viernes: 6:30 AM - 8:00 PM</p>
+            <p style="color: var(--text-secondary);">Sábados y Domingos: 7:00 AM - 7:00 PM</p>
+          </div>
+
+          <!-- Mapa Ficticio Decorativo Estilizado -->
+          <div style="width: 100%; height: 180px; background-color: var(--bg-tertiary); border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center; border: 1px solid var(--border-color); margin-top: 1rem;">
+            <p style="color: var(--text-muted); font-weight: 600;">🗺️ Mapa Interactivo de Ubicación</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- CART DRAWER -->
+  <div class="cart-drawer-overlay" id="cart-drawer-overlay"></div>
+  <aside class="cart-drawer" id="cart-drawer" role="dialog" aria-label="Carrito de compras" aria-hidden="true">
+    <div class="cart-header">
+      <h3>Tu Pedido Rápido 🛒</h3>
+      <button class="cart-close-btn" id="cart-close-btn" aria-label="Cerrar carrito">✕</button>
+    </div>
+    <div class="cart-body" id="cart-items-list"></div>
+    <div class="cart-footer">
+      <div class="cart-total-row">
+        <span>Total estimado:</span>
+        <span id="cart-total-price">$0.00</span>
+      </div>
+      <button class="btn btn-primary btn-block" id="checkout-btn">Confirmar Pedido</button>
+    </div>
+  </aside>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container text-center">
+      <p>&copy; 2026 Masa & Origen. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
